@@ -1,0 +1,6 @@
+{
+  "name": "مولد البريد المؤقت",
+  "description": "تطبيق لإنشاء بريد إلكتروني وهمي دائم مع إمكانية استلام رسائل ورموز التحقق بشكل فعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
